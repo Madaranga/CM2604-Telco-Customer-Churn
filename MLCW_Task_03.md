@@ -69,3 +69,31 @@ Customers should have appropriate mechanisms to question or challenge consequent
 Model versions, training datasets, evaluation results and deployment changes should be documented.
 
 Clear responsibilities should be assigned for model monitoring, incident handling, retraining and rollback when unacceptable behavior is identified.
+
+## 3. Limitations
+
+The dataset represents a particular telecommunications customer population and may not generalize to other companies, geographical regions or time periods.
+
+The target variable is imbalanced, making accurate identification of churned customers challenging.
+
+The exploratory analysis was conducted on the complete dataset before the training and testing split. Consequently, the test subset was not entirely unseen during exploratory analysis, although model fitting and hyperparameter optimization were restricted to the training dataset.
+
+Replacing missing total charges with zero relies on an assumption about newly registered customers that could not be independently confirmed.
+
+The dataset does not include detailed customer complaints, service interruptions or historical behavioral changes that may influence churn.
+
+The investigated feature relationships are associative rather than causal.
+
+## 4. Future Enhancements
+
+Future work could investigate additional classification algorithms, such as gradient boosting, and compare their performance with the implemented models.
+
+Class imbalance could be further addressed through resampling techniques applied within cross-validation pipelines.
+
+Classification thresholds could be optimized using validation data and business-specific costs associated with false positive and false negative predictions.
+
+Additional customer behavior and service quality information could improve predictive performance.
+
+External validation using more recent telecommunications datasets would provide stronger evidence of generalization.
+
+Probability calibration, additional explainability techniques and more comprehensive fairness assessments could improve deployment readiness.
