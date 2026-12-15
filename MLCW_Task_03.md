@@ -32,4 +32,40 @@ The classification models are intended to support customer retention decisions r
 
 Predictions should be treated as decision-support information rather than definitive judgments about customer behavior.
 
+## 2. Post-Deployment Ethical Strategies
 
+### 2.1 Continuous Performance Monitoring
+
+Model accuracy, precision, recall, F1-score and other relevant metrics should be monitored regularly when actual customer outcomes become available.
+
+Performance deterioration should trigger further investigation and model review.
+
+### 2.2 Data and Concept Drift Detection
+
+Customer behavior, service subscriptions and pricing structures may change over time. Input feature distributions and relationships between predictors and churn should therefore be monitored.
+
+Models should be retrained using representative and appropriately authorized data when significant changes are identified.
+
+### 2.3 Continuous Fairness Monitoring
+
+Model performance should be periodically evaluated across relevant customer groups to identify emerging disparities.
+
+Significant differences in false positive and false negative rates should be investigated and addressed before continued deployment.
+
+### 2.4 Privacy and Security
+
+Customer information should be protected through appropriate access controls, encryption, data retention policies and secure storage.
+
+The organization should comply with applicable data protection requirements.
+
+### 2.5 Human Oversight
+
+Customer retention decisions should remain subject to human review, particularly when predictions may lead to unfavorable customer treatment.
+
+Customers should have appropriate mechanisms to question or challenge consequential automated decisions.
+
+### 2.6 Accountability and Model Governance
+
+Model versions, training datasets, evaluation results and deployment changes should be documented.
+
+Clear responsibilities should be assigned for model monitoring, incident handling, retraining and rollback when unacceptable behavior is identified.
